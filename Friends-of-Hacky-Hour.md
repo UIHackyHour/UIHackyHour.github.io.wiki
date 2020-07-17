@@ -1,0 +1,4 @@
+- [Jose Jiminez](https://research.uiowa.edu/office-research-economic-development/contact-us/jj-jimenez)
+- [Adam Harding](https://hpc.uiowa.edu/about/research-computing-staff)
+- [Giang Rudderham](https://hpc.uiowa.edu/about/research-computing-staff)
+- [Jake Michaelson](https://medicine.uiowa.edu/psychiatry/profile/jacob-michaelson)
